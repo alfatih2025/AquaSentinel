@@ -1,0 +1,6 @@
+{
+  "name": "AquaSentinel AI",
+  "description": "Intelligent Water Filtration & Quality Monitoring System powered by AIoT technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
